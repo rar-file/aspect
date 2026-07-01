@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" font-family="ui-monospace, Menlo, Consolas, monospace">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#0A0A0A"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="340" fill="#F4F4F0"/>
+
+  <!-- PANEL A: square = level -->
+  <g>
+    <rect x="110" y="55" width="180" height="180" fill="none" stroke="#0A0A0A" stroke-width="9"/>
+    <circle cx="200" cy="207" r="17" fill="#E5240E"/>
+    <line x1="200" y1="207" x2="200" y2="194" stroke="#F4F4F0" stroke-width="3"/>
+    <text x="200" y="290" font-size="17" letter-spacing="3" fill="#0A0A0A" text-anchor="middle">SQUARE</text>
+    <text x="200" y="314" font-size="14" letter-spacing="4" fill="#0A0A0A" opacity="0.55" text-anchor="middle">SITS LEVEL</text>
+  </g>
+
+  <!-- PANEL B: wide = tilt right -->
+  <g>
+    <rect x="470" y="90" width="250" height="150" fill="none" stroke="#0A0A0A" stroke-width="9"/>
+    <rect x="672" y="192" width="40" height="40" fill="none" stroke="#E5240E" stroke-width="5"/>
+    <path d="M505 118 Q640 120 690 200" fill="none" stroke="#0A0A0A" stroke-width="3" stroke-dasharray="4 7" marker-end="url(#arrow)"/>
+    <circle cx="692" cy="212" r="16" fill="#E5240E"/>
+    <text x="595" y="290" font-size="17" letter-spacing="3" fill="#0A0A0A" text-anchor="middle">WIDE &amp; SHORT</text>
+    <text x="595" y="314" font-size="14" letter-spacing="4" fill="#0A0A0A" opacity="0.55" text-anchor="middle">TILTS RIGHT &#8600;</text>
+  </g>
+
+  <!-- PANEL C: tall = tilt left -->
+  <g>
+    <rect x="930" y="40" width="150" height="230" fill="none" stroke="#0A0A0A" stroke-width="9"/>
+    <rect x="940" y="222" width="40" height="40" fill="none" stroke="#E5240E" stroke-width="5"/>
+    <path d="M1055 75 Q1010 150 962 232" fill="none" stroke="#0A0A0A" stroke-width="3" stroke-dasharray="4 7" marker-end="url(#arrow)"/>
+    <circle cx="960" cy="242" r="16" fill="#E5240E"/>
+    <text x="1005" y="300" font-size="17" letter-spacing="3" fill="#0A0A0A" text-anchor="middle">TALL &amp; NARROW</text>
+    <text x="1005" y="324" font-size="14" letter-spacing="4" fill="#0A0A0A" opacity="0.55" text-anchor="middle">&#8601; TILTS LEFT</text>
+  </g>
+</svg>
